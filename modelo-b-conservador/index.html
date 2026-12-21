@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coneflex — modelo conservador</title>
+<meta name="claude:search" content="Modelo de site para uma empresa de equipamentos hidráulicos que mantém o layout do site atual (cabeçalho branco, menu azul-marinho, banner, produtos em destaque, catálogos e rodapé) e acrescenta busca, botão de WhatsApp, pedido de orçamento com fotos e correções de acessibilidade. Um botão mostra cada alteração marcada na página.">
+<meta name="description" content="Coneflex: líder na manutenção e comercialização de equipamentos hidráulicos em Ribeirão Preto-SP. Bombas, comandos, motores, válvulas, cilindros e mangueiras.">
+<meta property="og:title" content="Coneflex Equipamentos Hidráulicos">
+<meta property="og:description" content="Assistência técnica especializada em componentes hidráulicos. Orçamento gratuito.">
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1123);--alt:light-dark(#efeeec,#181a30);--ink:light-dark(#333,#e7e9f2);--head:light-dark(#1d1f3a,#f2f3f8);--mut:light-dark(#666,#a5aac0);--navy:#1b1e3c;--blue:light-dark(#1e5b99,#79b0ea);--red:#c8102e;--line:light-dark(#e2e1dd,#2a2e4e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Roboto,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Roboto Condensed",sans-serif;text-transform:uppercase;color:var(--head);line-height:1.1;margin:0 0 .5em}
+h2{font-size:clamp(26px,3.2vw,32px)}a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}section{padding:56px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;background:var(--navy);color:#fff;border:0;font:700 15px "Roboto Condensed";text-transform:uppercase;text-decoration:none;cursor:pointer}
+.btn.red{background:var(--red)}
+input,select,textarea{font:16px Roboto,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);padding:10px 12px;width:100%;min-height:44px}
+:focus-visible{outline:3px solid #ffb000;outline-offset:2px}[hidden]{display:none!important}
+html.chg [data-chg]{outline:3px dashed #ffb000;outline-offset:3px}html.chg [data-chg]:not(.wa){position:relative}
+html.chg [data-chg]::after{content:attr(data-chg);position:absolute;z-index:50;left:0;top:-14px;background:#ffb000;color:#1b1e3c;font:600 12px/1.3 Roboto;padding:2px 6px;text-transform:none;max-width:260px;white-space:normal}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.note{background:#ffb000;color:#1b1e3c;font-size:14px}.note .wrap{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;padding-block:6px}
+.note button{min-height:36px;border:2px solid #1b1e3c;background:none;font:600 14px Roboto;cursor:pointer;padding:0 12px;color:#1b1e3c}
+.hd .wrap{display:flex;align-items:center;gap:16px;min-height:76px}
+.logo{display:flex;align-items:center;gap:8px;text-decoration:none}.logo svg{width:44px;height:44px}
+.logo b{font:700 32px/1 "Roboto Condensed";color:var(--head)}.logo small{display:block;font:italic 12px Roboto;color:var(--mut);text-align:right}
+.tel{margin-left:auto;font:500 14px Roboto;color:var(--head);display:flex;flex-wrap:wrap;gap:4px 14px;justify-content:flex-end}.tel a{text-decoration:none}
+</style>
+<div class="note"><div class="wrap"><span>Modelo conservador: mesmo layout do site atual, com ajustes pontuais.</span><button id="chgBtn" aria-pressed="false">Mostrar alterações</button></div></div>
+<header class="hd"><div class="wrap">
+  <a class="logo" href="#topo" aria-label="Coneflex, início" id="topo">
+    <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="#c8102e"/><path d="M10 28c7-1 10-6 12-11m-7 15c8-1 12-7 14-13m-5 15c6-2 9-7 10-11" stroke="#fff" stroke-width="2.8" fill="none" stroke-linecap="round"/></svg>
+    <span><b>CONEFLEX</b><small>Equipamentos Hidráulicos</small></span>
+  </a>
+  <div class="tel"><a href="tel:+551635125090">(16) 3512-5090</a><a href="https://wa.me/5516991296656" data-chg="Número do WhatsApp agora é um link clicável">WhatsApp (16) 99129-6656</a></div>
+</div></header>
+
+<style>
+.nav{background:var(--navy);position:sticky;top:0;z-index:30}
+.nav .wrap{display:flex;align-items:center;justify-content:center;gap:2px;min-height:48px}
+.nav .wrap>a,.nav .dd>button{color:#fff;text-decoration:none;font:700 15px "Roboto Condensed";text-transform:uppercase;padding:14px 16px;background:none;border:0;cursor:pointer}
+.nav .dd{position:relative}.nav .dd ul{position:absolute;top:100%;left:0;min-width:300px;list-style:none;margin:0;padding:8px 0;background:var(--bg);box-shadow:0 8px 20px #0003;display:none}
+.nav .dd.open ul,.nav .dd:hover ul{display:block}.nav .dd li a{display:block;padding:9px 18px;text-decoration:none;font-size:14px}.nav .dd li a:hover{background:var(--alt);color:var(--blue)}
+.srch{display:flex;margin-left:12px}.srch input{width:180px;min-height:36px;border:0;font-size:15px}.srch button{min-height:36px;background:var(--red);color:#fff;border:0;padding:0 12px;cursor:pointer;font:700 14px "Roboto Condensed"}
+.burger{display:none;color:#fff;background:none;border:0;font:700 16px "Roboto Condensed";min-height:48px;cursor:pointer}
+@media(max-width:900px){.nav .wrap{justify-content:space-between;flex-wrap:wrap}.burger{display:block}.nav .wrap>a,.nav .dd{display:none}.nav.open .wrap>a,.nav.open .dd{display:block;width:100%}.nav .dd ul{position:static;box-shadow:none}.srch{margin:0;flex:1}.srch input{width:100%}}
+</style>
+<nav class="nav" id="nav"><div class="wrap">
+  <button class="burger" id="burger" aria-expanded="false">≡ Menu</button>
+  <a href="#topo">Home</a>
+  <div class="dd"><button aria-expanded="false">Produtos ▾</button><ul id="mProd"></ul></div>
+  <div class="dd"><button aria-expanded="false">Serviços ▾</button><ul id="mServ"></ul></div>
+  <a href="#catalogos">Catálogos</a>
+  <div class="dd"><button aria-expanded="false">Empresa ▾</button><ul id="mEmp"></ul></div>
+  <a href="#contato">Contato</a>
+  <a href="#orcamento" data-chg="“Shop” em manutenção virou “Orçamento”">Orçamento</a>
+  <form class="srch" id="sf" role="search" data-chg="Busca por código ou série, que não existia"><label for="sq" hidden>Buscar</label><input id="sq" placeholder="Buscar código ou série"><button>Buscar</button></form>
+</div></nav>
+
+<style>
+.hero{position:relative;background:#1a1c2e;color:#fff;min-height:440px;display:flex;align-items:center;overflow:hidden}
+.hero svg.bg{position:absolute;right:-60px;top:50%;transform:translateY(-50%);width:min(720px,90%);opacity:.9}
+.hero .wrap{position:relative;width:100%}
+.hero h1{color:#fff;font-size:clamp(34px,5vw,54px);max-width:12ch;margin-bottom:12px}.hero p{font-size:18px;margin:0 0 22px;max-width:40ch}
+.dots{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);display:flex;gap:8px}.dots button{width:14px;height:14px;border-radius:50%;border:2px solid #fff;background:none;padding:0;cursor:pointer}.dots button.on{background:#fff}
+</style>
+<section class="hero" aria-roledescription="carrossel"><svg class="bg" viewBox="0 0 600 400" id="gears" aria-hidden="true"></svg>
+  <div class="wrap" id="slide">
+    <h1 id="sh"></h1><p id="sp"></p><a class="btn red" id="sb" href="#servicos">Saiba mais</a>
+  </div>
+  <div class="dots" id="dots" data-chg="Banner com textos alternados e botões acessíveis"></div>
+</section>
+
+<style>
+.strip{background:var(--alt);padding:26px 0}.strip .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:center}
+.strip small{display:block;font:700 13px "Roboto Condensed";text-transform:uppercase;color:var(--blue)}.strip b{font:700 21px "Roboto Condensed";color:var(--head)}
+.nl{display:flex}.nl .btn{flex:none}
+@media(max-width:760px){.strip .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="strip"><div class="wrap">
+  <div><small>Ligue pra gente</small><b>(16) 99129-6656</b></div>
+  <div><small>Nosso e-mail</small><b>comercial@coneflex.com.br</b></div>
+  <form class="nl" id="nl"><label for="nle" hidden>Seu e-mail</label><input id="nle" type="email" placeholder="Seu melhor e-mail" required><button class="btn">Inscrever</button></form>
+</div></div>
+
+<style>
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:20px}
+.svc a{display:block;border:1px solid var(--line);padding:20px;text-decoration:none}.svc a:hover{border-color:var(--blue)}
+.svc b{font:700 18px "Roboto Condensed";text-transform:uppercase;color:var(--head);display:block}.svc span{color:var(--mut);font-size:15px}
+@media(max-width:800px){.svc{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="servicos" data-chg="Seção de serviços na home, no lugar da notícia de 2023"><div class="wrap">
+  <h2>Assistência técnica especializada</h2>
+  <p style="max-width:70ch">Técnicos treinados pelos fabricantes, peças certificadas ISO 9001, teste em bancadas exclusivas e garantia integral. Orçamento gratuito e sem compromisso.</p>
+  <div class="svc" id="svc"></div>
+</div></section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:20px}
+.p{text-align:center;border:1px solid var(--line);padding:18px 14px}.p .pic{aspect-ratio:4/3;background:var(--alt);display:grid;place-items:center;color:var(--mut);margin-bottom:12px}.p .pic svg{width:55%}
+.p b{display:block;font:700 16px "Roboto Condensed";text-transform:uppercase;color:var(--head)}.p small{display:block;color:var(--mut);margin-bottom:12px}
+.p .btn{min-height:40px;font-size:14px}
+.alt{background:var(--alt)}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="destaques"><div class="wrap">
+  <h2>Produtos em destaque</h2><div class="grid" id="g1"></div>
+</div></section>
+<section class="alt"><div class="wrap">
+  <h2>Os mais vendidos</h2><div class="grid" id="g2"></div>
+  <p id="res" hidden></p>
+</div></section>
+
+<style>
+.docs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:20px}
+.docs div{border:1px solid var(--line);padding:18px}.docs b{display:block;color:var(--head)}.docs p{margin:4px 0 12px;color:var(--mut);font-size:15px}
+</style>
+<section id="catalogos"><div class="wrap">
+  <h2>Últimas publicações</h2><div class="docs" id="docs"></div>
+</div></section>
+
+<style>
+.orc{background:var(--navy);color:#fff}.orc h2{color:#fff}
+.form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 18px;margin-top:20px}.form .f{grid-column:1/-1}
+.form label{display:block;font-weight:500;margin-bottom:4px}.form input,.form select,.form textarea{background:#fff;color:#333;border:0}
+.thumbs{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.thumbs img{width:72px;height:72px;object-fit:cover}
+.ok{background:#fff;color:#333;padding:18px;margin-top:18px}
+@media(max-width:640px){.form{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="orc" id="orcamento" data-chg="Formulário de orçamento com envio de fotos"><div class="wrap">
+  <h2>Tem uma dúvida ou gostaria de um orçamento?</h2>
+  <p>Envie os dados do componente e, se puder, uma foto da plaqueta.</p>
+  <form class="form" id="of">
+    <div><label for="on">Nome</label><input id="on" required autocomplete="name"></div>
+    <div><label for="ow">WhatsApp ou telefone</label><input id="ow" required type="tel" autocomplete="tel"></div>
+    <div><label for="ot">Assunto</label><select id="ot"><option>Orçamento de reparo</option><option>Cotação de produto</option><option>Outro assunto</option></select></div>
+    <div><label for="oc">Código ou modelo do componente</label><input id="oc"></div>
+    <div class="f"><label for="om">Mensagem</label><textarea id="om" rows="4"></textarea></div>
+    <div class="f"><label for="of1">Fotos (opcional)</label><input id="of1" type="file" accept="image/*" multiple style="background:none;color:#fff"><div class="thumbs" id="th"></div></div>
+    <div class="f"><button class="btn red">Enviar</button></div>
+  </form>
+  <div class="ok" id="ok" hidden></div>
+</div></section>
+
+<style>
+footer{background:var(--alt);padding:48px 0 0;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px}
+footer h3{font-size:17px;border-bottom:1px solid var(--line);padding-bottom:10px}footer ul{list-style:none;padding:0;margin:0}footer li a{display:block;padding:6px 0;text-decoration:none;border-bottom:1px solid var(--line)}footer li a::before{content:"› "}
+.cp{background:var(--navy);color:#c8cbe0;margin-top:40px;padding:16px 0;font-size:13px}
+.wa{position:fixed;right:18px;bottom:18px;z-index:40;width:58px;height:58px;border-radius:50%;background:#1fa855;display:grid;place-items:center;box-shadow:0 6px 18px #0005}.wa svg{width:30px;height:30px}
+@media(max-width:800px){footer .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){footer .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer id="contato"><div class="wrap">
+  <div><h3>Localização</h3><p><b>Matriz</b><br>Ribeirão Preto-SP | Brasil<br>Rua Taubaté, 334 | Vila Mariana<br>CEP 14075-020<br>Telefone: (16) 3512-5090<br>WhatsApp: (16) 99129-6656<br>comercial@coneflex.com.br</p></div>
+  <div><h3>Produtos</h3><ul id="fProd"></ul></div>
+  <div><h3>Serviços</h3><ul id="fServ"></ul></div>
+  <div><h3>Empresa</h3><ul id="fEmp"></ul></div>
+</div><div class="cp"><div class="wrap" style="display:block">© Coneflex Equipamentos Hidráulicos · Política de privacidade (LGPD)</div></div></footer>
+<a class="wa" href="https://wa.me/5516991296656?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Coneflex." aria-label="Falar no WhatsApp" data-chg="Botão de WhatsApp fixo em todas as páginas"><svg viewBox="0 0 32 32" fill="#fff"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.9.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg></a>
+
+<script>
+{
+const WA='5516991296656',$=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const prod=['Bombas de engrenagens em alumínio','Bombas de engrenagens em ferro','Bombas para caminhões basculantes','Bombas de palhetas vazão fixa','Bombas de palhetas vazão variável','Bombas de pistões axiais','Motores de pistões radiais','Motores orbitais','Motores de engrenagens','Válvulas hidráulicas','Comandos monoblocos/seccionados','Direções hidrostáticas (orbitrol)','Rotatores hidráulicos','Peças de reposição','Mangueiras hidráulicas','Mini centrais hidráulicas'];
+const serv=[['Reparação em bombas e motores hidráulicos','Engrenagens, palhetas e pistões'],['Reparação em válvulas modulares/linhas','Direcionais, fluxo, pressão, alívio e retenção'],['Reparação em válvulas de controle principal (comandos)','Monoblocos e seccionados'],['Reparação em direções hidrostáticas (orbitrol)','Troca de reparos e teste de torque'],['Reparação em cilindros hidráulicos','Vedações, guias e hastes'],['Montagem e prensagem de mangueiras','Mangueiras hidráulicas e industriais'],['Fabricação de cilindros hidráulicos','Por desenho ou amostra']];
+const emp=['Sobre nós','Onde atuamos?','Programa Pit Stop','Como trabalhamos?','Localização','Trabalhe conosco','Últimas notícias','Fornecedores','Qualidade','Programa Sugest'];
+const li=(a,h)=>a.map(x=>`<li><a href="${h}">${x}</a></li>`).join('');
+$('mProd').innerHTML=li(prod,'#destaques');$('mServ').innerHTML=li(serv.map(s=>s[0]),'#servicos');$('mEmp').innerHTML=li(emp,'#contato');
+$('fProd').innerHTML=li(prod.slice(0,7),'#destaques');$('fServ').innerHTML=li(serv.slice(0,5).map(s=>s[0]),'#servicos');$('fEmp').innerHTML=li(emp.slice(0,6),'#contato');
+$('svc').innerHTML=serv.slice(0,6).map(([t,s])=>`<a href="#orcamento" data-t="${t}"><b>${t}</b><span>${s}</span></a>`).join('');
+
+// menu: dropdown por clique (acessível no celular e no teclado)
+document.querySelectorAll('.dd>button').forEach(b=>b.addEventListener('click',()=>{const d=b.parentElement,o=!d.classList.contains('open');document.querySelectorAll('.dd').forEach(x=>{x.classList.remove('open');x.firstElementChild.setAttribute('aria-expanded','false')});d.classList.toggle('open',o);b.setAttribute('aria-expanded',o)}));
+document.addEventListener('click',e=>{if(!e.target.closest('.dd'))document.querySelectorAll('.dd').forEach(x=>x.classList.remove('open'));if(e.target.closest('.nav a'))$('nav').classList.remove('open')});
+$('burger').onclick=()=>{const o=$('nav').classList.toggle('open');$('burger').setAttribute('aria-expanded',o)};
+
+// banner
+const gear=(cx,cy,r,n,rot)=>{let d='';for(let i=0;i<n*4;i++){const a=rot+i*Math.PI*2/(n*4),rr=(i%4<2)?r:r-14;d+=(i?'L':'M')+(cx+rr*Math.cos(a)).toFixed(1)+' '+(cy+rr*Math.sin(a)).toFixed(1)}return d+'Z'};
+$('gears').innerHTML=`<path d="${gear(330,200,150,18,0)}" fill="#b98a4a"/><circle cx="330" cy="200" r="70" fill="#1a1c2e"/><circle cx="330" cy="200" r="40" fill="#8a6634"/><path d="${gear(520,90,80,10,.2)}" fill="#6b7088"/><circle cx="520" cy="90" r="28" fill="#1a1c2e"/>`;
+const slides=[['Procurando por assistência técnica especializada?','Faça a manutenção do seu equipamento com a gente!','#servicos'],['Peças de reposição com pronta entrega','Bombas, motores, comandos e orbitrol das principais marcas.','#destaques'],['Orçamento gratuito e sem compromisso','Envie uma foto da plaqueta e receba o retorno da nossa equipe.','#orcamento']];
+let si=0;const show=i=>{si=i;$('sh').textContent=slides[i][0];$('sp').textContent=slides[i][1];$('sb').href=slides[i][2];[...$('dots').children].forEach((d,j)=>{d.classList.toggle('on',j===i);d.setAttribute('aria-current',j===i)})};
+$('dots').innerHTML=slides.map((s,i)=>`<button aria-label="Banner ${i+1}"></button>`).join('');
+$('dots').addEventListener('click',e=>{const b=e.target.closest('button');if(b){show([...$('dots').children].indexOf(b));clearInterval(timer)}});
+show(0);const timer=matchMedia('(prefers-reduced-motion: reduce)').matches?0:setInterval(()=>show((si+1)%slides.length),6000);
+
+// produtos (os mesmos do site atual)
+const pic='<svg viewBox="0 0 100 70" fill="none" stroke="currentColor" stroke-width="3"><rect x="18" y="14" width="56" height="42" rx="12"/><circle cx="38" cy="35" r="10"/><circle cx="56" cy="35" r="8"/><path d="M74 35h14M4 35h14"/></svg>';
+const A=[['Geroler TN 24.0 motor Char-Lynn','Série 2000'],['Cj. rotativo 1.1/2" motor','Série M365'],['Cartucho bomba de palhetas','Série 20VQ'],['Corpo central pneumático','Série CH100'],['Bomba Uniport Jacto 2000/2500','3129920028'],['Bomba implemento Baldan','4280630004'],['Motor pistões axiais','Série 90R75'],['Bomba de palhetas','Série 25VQ']];
+const B=[['Corpo central elétrico','Série MD15'],['Corpo central manual','Série CH60'],['Jogo de pistões bomba','Série K3V'],['Peças de reposição','Série PV23'],['Comando monobloco 80L','Série CNFP80'],['Bomba de carga','Série A4VG'],['Bomba piloto Kawasaki','Série K3V112'],['Governador eletrônico','Série 90L55']];
+const card=([n,s])=>`<div class="p"><div class="pic">${pic}</div><b>${esc(n)}</b><small>${esc(s)}</small><a class="btn" href="https://wa.me/${WA}?text=${encodeURIComponent('Olá! Gostaria de uma cotação: '+n+' ('+s+')')}">Solicitar cotação</a></div>`;
+const draw=()=>{$('g1').innerHTML=A.map(card).join('');$('g2').innerHTML=B.map(card).join('')};draw();
+document.querySelector('#g1 .btn').dataset.chg='“Saiba mais” virou “Solicitar cotação” pelo WhatsApp';
+
+// busca
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+$('sf').addEventListener('submit',e=>{e.preventDefault();const k=norm($('sq').value.trim());const all=[...A,...B];const r=k?all.filter(([n,s])=>norm(n+' '+s).includes(k)):all;
+ $('g1').innerHTML=r.map(card).join('')||`<p style="grid-column:1/-1">Nenhum item para “${esc($('sq').value)}” na vitrine. <a href="https://wa.me/${WA}?text=${encodeURIComponent('Olá! Procuro: '+$('sq').value)}">Consulte pelo WhatsApp</a>: o estoque é maior que a vitrine.</p>`;
+ $('destaques').querySelector('h2').textContent=k?`Resultado para “${$('sq').value}”`:'Produtos em destaque';$('destaques').scrollIntoView()});
+
+const docs=[['Catálogo técnico: mangueiras hidráulicas','Visualize o catálogo técnico em PDF.'],['Manual: comando hidráulico monobloco série CNFP40','Visualize o manual em PDF.'],['Folder: linha agrícola','Visualize o folder em PDF.'],['Peças de reposição: Danfoss motor de pistões série 90M75','Visualize a lista de peças em PDF.'],['Folder: linha canavieira','Visualize o folder em PDF.']];
+$('docs').innerHTML=docs.map(([t,d])=>`<div><b>${t}</b><p>${d}</p><a class="btn" href="#catalogos">Visualizar</a></div>`).join('');
+
+// formulários
+$('svc').addEventListener('click',e=>{const a=e.target.closest('[data-t]');if(a){$('ot').value='Orçamento de reparo';$('om').value='Serviço: '+a.dataset.t+'\n'}});
+$('of1').addEventListener('change',e=>{$('th').innerHTML='';[...e.target.files].slice(0,6).forEach(f=>{const i=new Image();i.alt=f.name;i.src=URL.createObjectURL(f);$('th').append(i)})});
+$('of').addEventListener('submit',e=>{e.preventDefault();const v=i=>$(i).value.trim();const txt=`${v('ot')}\nNome: ${v('on')}\nContato: ${v('ow')}\nCódigo/modelo: ${v('oc')}\n${v('om')}`;
+ $('ok').hidden=false;$('ok').innerHTML=`<b>Mensagem pronta.</b> No site publicado ela vai para comercial@coneflex.com.br com as fotos anexadas. Neste modelo: <a href="https://wa.me/${WA}?text=${encodeURIComponent(txt)}">enviar pelo WhatsApp</a>.`;$('of').reset();$('th').innerHTML=''});
+$('nl').addEventListener('submit',e=>{e.preventDefault();$('nl').innerHTML='<b>Inscrição registrada (demonstração).</b>'});
+
+// mostrar alterações
+$('chgBtn').onclick=()=>{const o=document.documentElement.classList.toggle('chg');$('chgBtn').setAttribute('aria-pressed',o);$('chgBtn').textContent=o?'Ocultar alterações':'Mostrar alterações'};
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
